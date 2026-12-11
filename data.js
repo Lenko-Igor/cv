@@ -41,7 +41,7 @@ export const techSkills = (lg) => ([
       { name: 'JavaScript (ES6)', level: LEVEL[lg].ADVANCED },
       { name: 'TypeScript', level: LEVEL[lg].ADVANCED },
       { name: 'HTML/CSS', level: LEVEL[lg].ADVANCED },
-      { name: 'SASS/SCCS', level: LEVEL[lg].ADVANCED },
+      { name: 'SASS/SCSS', level: LEVEL[lg].ADVANCED },
     ]
   },
   {
@@ -85,7 +85,7 @@ export const techSkills = (lg) => ([
     title: TITLES[lg].VCS,
     skills: [
       { name: 'Jira', level: LEVEL[lg].ADVANCED },
-      { name: 'Gid', level: LEVEL[lg].ADVANCED },
+      { name: 'Git', level: LEVEL[lg].ADVANCED },
       { name: 'Bitbucket', level: LEVEL[lg].ADVANCED },
       { name: 'Azure', level: LEVEL[lg].BASIC },
     ]
