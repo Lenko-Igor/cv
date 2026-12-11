@@ -6,15 +6,15 @@ export const LANGUAGE = {
 export const LEVEL = {
   [LANGUAGE.EN]: {
     PRE_INTERMEDIATE: "Pre-Intermediate (A2)",
-    INTERMEDIATE: "Intermediate (B1)",
+    INTERMEDIATE: "Intermediate (B1) · daily communication with customers",
     EXPERT: "Expert",
     NATIVE: "Native",
   },
   [LANGUAGE.RU]: {
-    PRE_INTERMEDIATE: "Предпрофессиональный (A2)",
-    INTERMEDIATE: "Профессиональный (B1)",
+    PRE_INTERMEDIATE: "Предпороговый (A2)",
+    INTERMEDIATE: "Средний (B1) · ежедневная коммуникация с заказчиками",
     EXPERT: "Эксперт",
-    NATIVE: "Родной",
+    NATIVE: "Родной",
   },
 };
 
@@ -39,20 +39,28 @@ export const BLOCK_TITLES = {
 
 export const TITLES = {
   [LANGUAGE.EN]: {
+    JOB_TITLE: "Frontend Developer (React, Next.js, TypeScript)",
+    LOCATION: "Location",
     PHONE: "Phone",
     EMAIL: "E-mail",
     LINKEDIN: "LinkedIn",
+    GITHUB: "GitHub",
     TELEGRAM: "Telegram",
     PROFICIENT_IN: "Proficient in",
-    EXPERIENCED_WITH: "Experienced with",
+    EXPERIENCED_WITH: "Also worked with",
+    TOOLING_PRACTICES: "Tooling & practices",
   },
   [LANGUAGE.RU]: {
+    JOB_TITLE: "Frontend-разработчик (React, Next.js, TypeScript)",
+    LOCATION: "Локация",
     PHONE: "Телефон",
     EMAIL: "Эл.почта",
     LINKEDIN: "LinkedIn",
+    GITHUB: "GitHub",
     TELEGRAM: "Telegram",
     PROFICIENT_IN: "Уверенно владею",
     EXPERIENCED_WITH: "Есть опыт работы с",
+    TOOLING_PRACTICES: "Инструменты и практики",
   },
 };
 
@@ -60,21 +68,12 @@ export const USER = {
   [LANGUAGE.EN]: {
     FIRST_NAME: "Igor",
     LAST_NAME: "Lenko",
-    SELF_PRESENTATION: `Frontend Developer with 6+ years of experience specializing in building 
-        scalable web applications using React, Next.js, and TypeScript. Proven track record in 
-        optimizing development workflows (reducing dev time by 30%) and mentoring junior developers. 
-        Experienced in cross-functional collaboration across diverse domains (MedTech, HR Tech, Sports). 
-        Passionate about writing clean, maintainable code and delivering user-centric solutions.`,
+    SELF_PRESENTATION: `Frontend developer with 7+ years of commercial experience building scalable web applications with React, Next.js and TypeScript. Led frontend development of several products from architecture to launch (MedTech, HR Tech, Safety Tech, Sports). Mentor of junior developers and active code reviewer. Comfortable communicating directly with customers and translating business requirements into technical solutions.`,
   },
   [LANGUAGE.RU]: {
     FIRST_NAME: "Игорь",
     LAST_NAME: "Ленько",
-    SELF_PRESENTATION: `Фронтенд-разработчик с опытом работы более 6 лет, специализирующийся на создании 
-        масштабируемых веб-приложений на React, Next.js и TypeScript. Имею успешный опыт оптимизации 
-        процессов разработки (сокращение времени разработки на 30%) и менторства junior-разработчиков. 
-        Обладаю опытом кросс-функционального взаимодействия в различных предметных областях 
-        (MedTech, HR Tech, спортивная индустрия). Стремлюсь писать чистый, легко поддерживаемый код и 
-        создавать решения, ориентированные на потребности пользователя.`,
+    SELF_PRESENTATION: `Frontend-разработчик с коммерческим опытом 7+ лет: масштабируемые веб-приложения на React, Next.js и TypeScript. Вёл фронтенд-разработку нескольких продуктов от архитектуры до запуска (MedTech, HR Tech, цифровизация промышленной безопасности, спортивная индустрия). Менторю junior-разработчиков, активно провожу код-ревью. Умею работать напрямую с заказчиком и переводить бизнес-требования в технические решения.`,
   },
 };
 
@@ -82,40 +81,41 @@ export const EXPERIENCES = {
   [LANGUAGE.EN]: {
     FLEXI_TECH: {
       period: "September 2025 - Present",
-      jobTitle: "Software Engineer (Next.js, Nest.js, Apollo)",
+      jobTitle: "Frontend Developer (Next.js, NestJS, Apollo)",
       responsibilities: [
-        "Developed and maintained core modules of a complex personnel management web application using Next.js, NestJS, and Apollo GraphQL",
-        "Actively participated in Agile ceremonies, including sprint planning, task decomposition, and accurate effort estimation",
+        "Developing and maintaining core modules of a personnel management web application (Next.js, NestJS, Apollo GraphQL)",
+        "Collaborating with backend and design teams on API contracts and UI behavior; participating in sprint planning, estimation and task decomposition",
       ],
       achievementTitle: "Achievement",
-      achievements: ["Successfully delivered critical features under strict NDA constraints, ensuring high code quality and seamless integration with backend services, which stabilized the application's core workflow and improved system reliability"],
+      achievements: [
+        "Delivered several critical features under strict NDA constraints, ensuring high code quality and seamless integration with backend services — stabilized the application's core workflow and improved system reliability",
+      ],
     },
     UNiDEV: {
-      period: "February 2025 - January 2026",
-      jobTitle: "Frontend Developer (React.js)",
+      period: "February 2025 - January 2026 (contract)",
+      jobTitle: "Frontend Developer (React, Redux Toolkit)",
       responsibilities: [
-        "Developed scalable frontend features for an HR management platform using React.js",
-        "Took ownership of specific application modules, ensuring predictable and consistent feature delivery within 2-week Agile sprints",
+        "Built frontend features for an HR management platform (React, Redux Toolkit)",
+        "Owned several application modules end-to-end, delivering predictably within 2-week sprints",
       ],
       achievementTitle: "Achievements",
       achievements: [
-        `- Rapidly onboarded onto the project, mastering technical nuances within the first week and immediately contributing to the codebase`,
-        `- Initiated and enforced thorough task decomposition and collaborative technical discussions, resulting in a 50% reduction in production bugs`,
+        "Onboarded into an unfamiliar codebase within the first week and started shipping production code immediately",
+        "Introduced detailed task decomposition and pre-implementation technical discussions in the team, significantly reducing the number of bugs reaching production",
       ],
     },
     SOFTTECO: {
       period: "August 2021 - February 2025",
       jobTitle: "Frontend Developer",
       responsibilities: [
-        "Led the frontend development and successful launch of multiple web applications across diverse domains",
-        "Conducted code reviews, estimated tasks, and participated in technology stack selection for new projects",
-        "Facilitated clear communication between customers and the development team, and onboarded/mentored new developers",
+        "Led frontend development and launch of several web products across MedTech, Safety Tech and Sports domains; participated in technology stack selection for new projects",
+        "Conducted code reviews, estimated tasks, communicated directly with customers, onboarded and mentored new developers",
       ],
       achievementTitle: "Achievements",
       achievements: [
-        `- MedTech: implemented a real-time online chat using WebSockets, which was a key factor in the customer's successful product presentation to investors`,
-        `- Safety Tech: developed an interactive Drag-and-Drop interface for placing equipment icons on building blueprints in a fire safety digitization app, receiving direct praise from the client and positive user feedback`,
-        `- Sports: proposed and implemented a mock-data strategy for parallel frontend-backend development, reducing overall feature development time by 30%`,
+        "MedTech: implemented a real-time WebSocket-based chat that became a key demo feature in the customer's investor presentation",
+        "Safety Tech: built an interactive drag-and-drop editor for placing equipment icons on building floor plans in a fire-safety digitization app — praised directly by the client",
+        "Sports: proposed and implemented a mock-data strategy enabling parallel frontend/backend development, cutting feature delivery time by ~30%",
       ],
     },
     FREELANCER: {
@@ -123,7 +123,7 @@ export const EXPERIENCES = {
       jobTitle: "Frontend Developer (HTML, CSS, JavaScript)",
       responsibilities: [
         "Developed responsive landing pages and browser extensions from scratch based on client requirements",
-        "Provided ongoing technical support, bug fixing, and performance optimization for existing web projects",
+        "Provided ongoing support: bug fixing and performance optimization of existing projects",
       ],
       achievements: [],
     },
@@ -131,48 +131,49 @@ export const EXPERIENCES = {
   [LANGUAGE.RU]: {
     FLEXI_TECH: {
       period: "Сентябрь 2025 - по настоящее время",
-      jobTitle: "Software engineer (Next.js, Nest.js, Apollo)",
+      jobTitle: "Frontend-разработчик (Next.js, NestJS, Apollo)",
       responsibilities: [
-        "Разработка и поддержка ключевых модулей сложного веб-приложения для управления персоналом с использованием Next.js, NestJS и Apollo GraphQL",
-        "Активное участие в Agile-церемониях: планирование спринтов, декомпозиция задач и точная оценка трудозатрат",
+        "Разработка и поддержка ключевых модулей веб-приложения для управления персоналом (Next.js, NestJS, Apollo GraphQL)",
+        "Согласование API-контрактов и поведения UI с бэкендом и дизайном; участие в планировании спринтов, оценке и декомпозиции задач",
       ],
       achievementTitle: "Достижение",
-      achievements: ["Успешная реализация критически важных функций в условиях строгого NDA. Обеспечение высокого качества кода и бесшовной интеграции с бэкендом, что стабилизировало основные бизнес-процессы приложения и повысило его надежность"],
+      achievements: [
+        "Реализовал несколько критически важных функций в условиях строгого NDA, обеспечив высокое качество кода и бесшовную интеграцию с бэкендом, — это стабилизировало ключевые бизнес-процессы приложения и повысило его надежность",
+      ],
     },
     UNiDEV: {
-      period: "Февраль 2025 - Январь 2026",
-      jobTitle: "Frontend разработчик (React.js)",
+      period: "Февраль 2025 - Январь 2026 (контракт)",
+      jobTitle: "Frontend-разработчик (React, Redux Toolkit)",
       responsibilities: [
-        "Разработка масштабируемых фронтенд-решений для HR-платформы с использованием React.js",
-        "Взятие на себя ответственности (ownership) за ключевые модули приложения, что обеспечило предсказуемую и стабильную поставку функционала в рамках 2-недельных Agile-спринтов",
+        "Разработка фронтенд-функционала HR-платформы (React, Redux Toolkit)",
+        "Полная ответственность (ownership) за несколько модулей приложения, предсказуемая поставка в рамках 2-недельных спринтов",
       ],
       achievementTitle: "Достижения",
       achievements: [
-        `- Быстрый онбординг в проект: освоение технических нюансов в течение первой недели и немедленное начало продуктивной работы с кодом`,
-        `- Инициация и внедрение практики детальной декомпозиции задач и совместного технического обсуждения, что привело к снижению количества багов в продакшене на 50%`,
+        "Онбордился в незнакомую кодовую базу за первую неделю и сразу начал поставлять продакшн-код",
+        "Внедрил в команде детальную декомпозицию задач и предварительное техническое обсуждение, что заметно снизило количество багов, доходящих до продакшена",
       ],
     },
     SOFTTECO: {
       period: "Август 2021 - Февраль 2025",
-      jobTitle: "Frontend разработчик",
+      jobTitle: "Frontend-разработчик",
       responsibilities: [
-        "Лидировал фронтенд-разработку и успешный запуск нескольких веб-приложений в различных предметных областях",
-        "Проводил код-ревью, оценивал трудозатраты и участвовал в выборе технологического стека для новых проектов",
-        "Наладил эффективную коммуникацию между заказчиками и командой разработки, а также занимался онбордингом и менторством новых разработчиков",
+        "Вёл фронтенд-разработку и запуск нескольких продуктов в доменах MedTech, цифровизация промышленной безопасности и спорт; участвовал в выборе технологического стека для новых проектов",
+        "Проводил код-ревью, оценивал задачи, общался напрямую с заказчиками, онбордил и менторил новых разработчиков",
       ],
       achievementTitle: "Достижения",
       achievements: [
-        `- MedTech: реализовал онлайн-чат в реальном времени с использованием WebSockets, что стало ключевым фактором успешной презентации продукта заказчиком перед инвесторами`,
-        `- Безопасность: разработал интерактивный Drag-and-Drop интерфейс для размещения иконок оборудования на поэтажных планах зданий в приложении для цифровизации пожарной безопасности, получив прямую благодарность от клиента и положительные отзывы пользователей`,
-        `- Спорт: предложил и внедрил стратегию использования mock-данных для параллельной разработки фронтенда и бэкенда, что сократило общее время разработки фич на 30%`,
+        "MedTech: реализовал чат реального времени на WebSockets — ключевой фича-демо на презентации продукта заказчика перед инвесторами",
+        "Промышленная безопасность: разработал интерактивный drag-and-drop-редактор размещения оборудования на поэтажных планах в приложении цифровизации пожарной безопасности — получил прямую благодарность клиента",
+        "Спорт: предложил и внедрил стратегию mock-данных для параллельной разработки фронтенда и бэкенда, сократив срок поставки фич примерно на 30%",
       ],
     },
     FREELANCER: {
       period: "Январь 2020 - Август 2021",
-      jobTitle: "Frontend разработчик (HTML, CSS, JavaScript)",
+      jobTitle: "Frontend-разработчик (HTML, CSS, JavaScript)",
       responsibilities: [
-        "Разработка адаптивных лендингов и браузерных расширений с нуля в соответствии с требованиями клиентов",
-        "Оказание технической поддержки, исправление багов и оптимизация производительности существующих веб-проектов",
+        "Разрабатывал адаптивные лендинги и браузерные расширения с нуля по требованиям заказчиков",
+        "Обеспечивал сопровождение: исправление багов и оптимизация производительности существующих проектов",
       ],
       achievements: [],
     },
@@ -201,7 +202,7 @@ export const EDUCATIONS = {
     0: {
       name: "RSSchool",
       subject: "Frontend разработчик JavaScript",
-      period: "Декабрь 2020 - Май 2021",
+      period: "Декабрь 2020 - Май 2021",
     },
     1: {
       name: "IT-Academy",

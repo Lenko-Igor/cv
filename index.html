@@ -7,7 +7,12 @@
   <script src="https://kit.fontawesome.com/c88fc5da2a.js" crossorigin="anonymous"></script>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans+Condensed:ital,wght@0,300;0,700;1,300&display=swap"
     rel="stylesheet">
-  <title>Summary_Igor_Lenko</title>
+  <title>Igor Lenko — Frontend Developer (React, Next.js, TypeScript)</title>
+  <meta name="description" content="Frontend developer with 7+ years of commercial experience: React, Next.js, TypeScript. Led frontend development of products in MedTech, HR Tech, Safety Tech and Sports domains.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Igor Lenko — Frontend Developer">
+  <meta property="og:description" content="React, Next.js, TypeScript. 7+ years of commercial experience.">
+  <meta property="og:image" content="./assets/images/igor.png">
   <link rel="stylesheet" href="./assets/styles/style.css">
   <link rel="stylesheet" href="./assets/styles/media.css">
 
@@ -92,12 +97,14 @@
               <span>{{ item }}</span>
             </li>
           </ul>
-          <p class="achivment_title">{{ achievementTitle }}</p>
-          <ul class="list">
-            <li v-for="item in achievements" class="item">
-              <span>{{ item }}</span>
-            </li>
-          </ul>
+          <template v-if="achievementTitle">
+            <p class="achivment_title">{{ achievementTitle }}</p>
+            <ul class="list">
+              <li v-for="item in achievements" class="item">
+                <span>{{ item }}</span>
+              </li>
+            </ul>
+          </template>
         </div>
   
         <h3 class="bg-grey">{{ titles.EDUCATION }}:</h3>
