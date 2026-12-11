@@ -36,65 +36,44 @@ export const commonInfo = (lg) => ({
 
 export const techSkills = (lg) => ([
   {
-    title: TITLES[lg].PROGRAMMING_LANGUAGES,
+    title: TITLES[lg].PROFICIENT_IN,
     skills: [
-      { name: 'JavaScript (ES6)', level: LEVEL[lg].ADVANCED },
-      { name: 'TypeScript', level: LEVEL[lg].ADVANCED },
-      { name: 'HTML/CSS', level: LEVEL[lg].ADVANCED },
-      { name: 'SASS/SCSS', level: LEVEL[lg].ADVANCED },
+      'JavaScript (ES6+)',
+      'TypeScript',
+      'React',
+      'Next.js',
+      'Redux Toolkit',
+      'HTML5/CSS3',
+      'SCSS',
+      'REST API',
+      'AJAX',
+      'MobX',
+      'MUI',
+      'Ant Design',
+      'Bootstrap',
+      'Visual Studio Code',
+      'npm',
+      'Jira',
+      'Git',
+      'Bitbucket',
+      'Kanban',
+      'Scrum',
     ]
   },
   {
-    title: TITLES[lg].DEV_TECHNOLOGIES,
+    title: TITLES[lg].EXPERIENCED_WITH,
     skills: [
-      { name: 'React.js', level: LEVEL[lg].ADVANCED },
-      { name: 'Next.js', level: LEVEL[lg].ADVANCED },
-      { name: 'React Native', level: LEVEL[lg].BASIC },
-      { name: 'Vue.js', level: LEVEL[lg].BASIC },
-      { name: 'Node.js', level: LEVEL[lg].BASIC },
-      { name: 'Express.js', level: LEVEL[lg].BASIC },
-      { name: 'NestJS', level: LEVEL[lg].BASIC },
-      { name: 'RestAPI', level: LEVEL[lg].ADVANCED },
-      { name: 'JSON', level: LEVEL[lg].ADVANCED },
-      { name: 'AJAX', level: LEVEL[lg].ADVANCED },
-      { name: 'MobX', level: LEVEL[lg].ADVANCED },
-      { name: 'Redux toolkit', level: LEVEL[lg].ADVANCED },
-      { name: 'Zustand', level: LEVEL[lg].BASIC },
-      { name: 'Apollo', level: LEVEL[lg].BASIC },
-      { name: 'MUI', level: LEVEL[lg].ADVANCED },
-      { name: 'Ant Design', level: LEVEL[lg].ADVANCED },
-      { name: 'Bootstrap', level: LEVEL[lg].ADVANCED },
-    ]
-  },
-  {
-    title: TITLES[lg].DATABASES,
-    skills: [
-      { name: 'PostgreSQL', level: LEVEL[lg].BASIC },
-    ]
-  },
-  {
-    title: TITLES[lg].IDE,
-    skills: [
-      { name: 'Visual Studio Code', level: LEVEL[lg].ADVANCED },
-      { name: 'npm', level: LEVEL[lg].ADVANCED },
-      { name: 'Webpack', level: LEVEL[lg].BASIC },
-      { name: 'Vite', level: LEVEL[lg].BASIC },
-    ]
-  },
-  {
-    title: TITLES[lg].VCS,
-    skills: [
-      { name: 'Jira', level: LEVEL[lg].ADVANCED },
-      { name: 'Git', level: LEVEL[lg].ADVANCED },
-      { name: 'Bitbucket', level: LEVEL[lg].ADVANCED },
-      { name: 'Azure', level: LEVEL[lg].BASIC },
-    ]
-  },
-  {
-    title: TITLES[lg].DEV_METHODOLOGIES,
-    skills: [
-      { name: 'Kanban', level: LEVEL[lg].ADVANCED },
-      { name: 'Scrum', level: LEVEL[lg].ADVANCED },
+      'Node.js',
+      'NestJS',
+      'PostgreSQL',
+      'Webpack',
+      'Vite',
+      'React Native',
+      'GraphQL (Apollo)',
+      'Vue.js',
+      'Express.js',
+      'Zustand',
+      'Azure',
     ]
   },
 ])
