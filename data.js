@@ -3,7 +3,7 @@ import { EDUCATIONS, EXPERIENCES, LEVEL, TITLES, USER } from "./constants/index.
 export const commonInfo = (lg) => ({
   fullName: `${USER[lg].FIRST_NAME} ${USER[lg].LAST_NAME}`,
   avatar: {
-    src: './assets/images/igor.png',
+    src: './assets/images/avatar.jpg',
     alt: USER[lg].LAST_NAME,
     title: USER[lg].LAST_NAME,
   },
