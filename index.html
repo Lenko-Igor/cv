@@ -51,8 +51,8 @@
         <div v-for="{ title, skills } in techSkills">
           <h4>{{ title }}:</h4>
           <ul>
-            <li v-for="{ name, level } in skills" class="item">
-              <span>{{ name }}</span><span>{{ level }}</span>
+            <li v-for="name in skills" class="item">
+              <span>{{ name }}</span>
             </li>
           </ul>
         </div>
