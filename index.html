@@ -5,16 +5,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script src="https://kit.fontawesome.com/c88fc5da2a.js" crossorigin="anonymous"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans+Condensed:ital,wght@0,300;0,700;1,300&display=swap"
-    rel="stylesheet">
-  <title>Summary_Igor_Lenko</title>
   <link rel="stylesheet" href="./assets/styles/style.css">
   <link rel="stylesheet" href="./assets/styles/media.css">
-
+  <title>Igor Lenko - CV</title>
 </head>
 
 <body>
   <div id="app">
+    <button id="btn">{{ lgBtnTitle }}</button>
     <header class="container">
         <div class="header">
             <div class="header-left_block">
@@ -35,81 +33,87 @@
                 v-bind:src="user.avatar.src"
                 v-bind:alt="user.avatar.alt"
                 v-bind:title="user.avatar.title"
-                width="100px"
-                height="100px"
+                width="90"
+                height="90"
               >
             </div>
-
-        </div>
-        <div class="header-btn">
-            <button id="btn">{{ lgBtnTitle }}</button>
         </div>
     </header>
     <main class="main container">
       <div class="left_block">
-        <h3 class="bg-grey">{{ titles.TECH_SKILLS }}:</h3>
-        <div v-for="{ title, skills } in techSkills">
-          <h4>{{ title }}:</h4>
-          <ul>
-            <li v-for="name in skills" class="item">
-              <span>{{ name }}</span>
-            </li>
-          </ul>
+        <div class="card">
+          <h3 class="section-title"><i class="fas fa-code"></i> {{ titles.TECH_SKILLS }}</h3>
+          <div v-for="{ title, skills } in techSkills" class="skill-group">
+            <h4>{{ title }}</h4>
+            <ul>
+              <li v-for="name in skills">
+                <span>{{ name }}</span>
+              </li>
+            </ul>
+          </div>
         </div>
-  
-        <h3 class="bg-grey">{{ titles.LANGUAGES }}:</h3>
-        <p v-for="{ name, level } in languages">
-          {{ name }}: {{ level }}
-        </p>
+
+        <div class="card">
+          <h3 class="section-title"><i class="fas fa-globe"></i> {{ titles.LANGUAGES }}</h3>
+          <div v-for="{ name, level } in languages" class="lang-item">
+            <span>{{ name }}</span>
+            <span>{{ level }}</span>
+          </div>
+        </div>
       </div>
 
       <div class="right_block">
-        <h3 class="bg-grey">{{ titles.ABOUT_MYSELF }}:</h3>
-        <p class="selfPresentation_text">{{ selfPresentation }}</p>
-  
-        <h3 class="bg-grey">{{ titles.EXPERIENCE }}:</h3>
-        <div
-          v-for="{
-            period,
-            company,
-            jobTitle,
-            responsibilities,
-            achievementTitle,
-            achievements,
-          } in experience"
-          class="experience"
-        >
-        <h4 class="company">{{ company }}</h4>
-        <p class="job_title">{{ jobTitle }}</p>
-        <div class="period">
-          <i class="far fa-calendar-alt"></i>
-          <p>{{ period }}</p>
+        <div class="card">
+          <h3 class="section-title"><i class="fas fa-user"></i> {{ titles.ABOUT_MYSELF }}</h3>
+          <p class="selfPresentation_text">{{ selfPresentation }}</p>
         </div>
 
+        <div class="card">
+          <h3 class="section-title"><i class="fas fa-briefcase"></i> {{ titles.EXPERIENCE }}</h3>
+          <div
+            v-for="{
+              period,
+              company,
+              jobTitle,
+              responsibilities,
+              achievementTitle,
+              achievements,
+            } in experience"
+            class="experience"
+          >
+            <h4 class="company">{{ company }}</h4>
+            <p class="job_title">{{ jobTitle }}</p>
+            <div class="period">
+              <i class="far fa-calendar-alt"></i>
+              <p>{{ period }}</p>
+            </div>
 
-          <ul class="list">
-            <li v-for="item in responsibilities" class="item">
-              <span>{{ item }}</span>
-            </li>
-          </ul>
-          <p class="achivment_title">{{ achievementTitle }}</p>
-          <ul class="list">
-            <li v-for="item in achievements" class="item">
-              <span>{{ item }}</span>
-            </li>
-          </ul>
+            <ul class="list">
+              <li v-for="item in responsibilities">
+                <span>{{ item }}</span>
+              </li>
+            </ul>
+            <p class="achivment_title" v-if="achievements && achievements.length">{{ achievementTitle }}</p>
+            <ul class="list" v-if="achievements && achievements.length">
+              <li v-for="item in achievements">
+                <span>{{ item }}</span>
+              </li>
+            </ul>
+          </div>
         </div>
-  
-        <h3 class="bg-grey">{{ titles.EDUCATION }}:</h3>
-        <div
-          v-for="{ name, subject, period } in educations"
-          class="education"
-        >
-          <h4>{{ name }}</h4>
-          <p class="subject">{{ subject }}</p>
-          <div class="period">
-            <i class="far fa-calendar-alt"></i>
-            <p>{{ period }}</p>
+
+        <div class="card">
+          <h3 class="section-title"><i class="fas fa-graduation-cap"></i> {{ titles.EDUCATION }}</h3>
+          <div
+            v-for="{ name, subject, period } in educations"
+            class="education"
+          >
+            <h4>{{ name }}</h4>
+            <p class="subject">{{ subject }}</p>
+            <div class="period">
+              <i class="far fa-calendar-alt"></i>
+              <p>{{ period }}</p>
+            </div>
           </div>
         </div>
       </div>

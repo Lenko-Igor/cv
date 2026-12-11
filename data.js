@@ -3,15 +3,19 @@ import { EDUCATIONS, EXPERIENCES, LEVEL, TITLES, USER } from "./constants/index.
 export const commonInfo = (lg) => ({
   fullName: `${USER[lg].FIRST_NAME} ${USER[lg].LAST_NAME}`,
   avatar: {
-    src: './assets/images/igor.png',
+    src: './assets/images/avatar.jpg',
     alt: USER[lg].LAST_NAME,
     title: USER[lg].LAST_NAME,
   },
-  jobTitle: 'Software Engineer (React.js, Next.js, Nest.js)',
+  jobTitle: TITLES[lg].JOB_TITLE,
   contacts: [
     {
+      title: `${TITLES[lg].LOCATION}:`,
+      value: lg === 'en' ? 'Belarus · Remote-ready' : 'Беларусь · готов к удалённой работе',
+    },
+    {
       title: `${TITLES[lg].PHONE}:`,
-      value: '+375 29 363-5859',
+      value: '+375 29 363-58-59',
       href: 'tel:+375293635859',
     },
     {
@@ -21,14 +25,20 @@ export const commonInfo = (lg) => ({
     },
     {
       title: `${TITLES[lg].LINKEDIN}:`,
-      value: 'igor-lenko-4315903b',
+      value: 'linkedin.com/in/igor-lenko-4315903b',
       href: 'https://www.linkedin.com/in/igor-lenko-4315903b',
+      target: '_blank',
+    },
+    {
+      title: `${TITLES[lg].GITHUB}:`,
+      value: 'github.com/lenko-igor',
+      href: 'https://github.com/lenko-igor',
       target: '_blank',
     },
     {
       title: `${TITLES[lg].TELEGRAM}:`,
       value: '@IgorL81',
-      href: 'https://web.telegram.org',
+      href: 'https://t.me/IgorL81',
       target: '_blank',
     }
   ],
@@ -40,24 +50,19 @@ export const techSkills = (lg) => ([
     skills: [
       'JavaScript (ES6+)',
       'TypeScript',
+      'HTML5 / CSS3',
+      'SCSS',
       'React',
       'Next.js',
       'Redux Toolkit',
-      'HTML5/CSS3',
-      'SCSS',
-      'REST API',
-      'AJAX',
       'MobX',
+      'Zustand',
+      'REST API',
+      'GraphQL (Apollo)',
+      'WebSockets',
       'MUI',
       'Ant Design',
       'Bootstrap',
-      'Visual Studio Code',
-      'npm',
-      'Jira',
-      'Git',
-      'Bitbucket',
-      'Kanban',
-      'Scrum',
     ]
   },
   {
@@ -65,15 +70,29 @@ export const techSkills = (lg) => ([
     skills: [
       'Node.js',
       'NestJS',
+      'Express.js',
       'PostgreSQL',
+      'React Native',
+      'Vue.js',
+      'Azure',
+    ]
+  },
+  {
+    title: TITLES[lg].TOOLING_PRACTICES,
+    skills: [
       'Webpack',
       'Vite',
-      'React Native',
-      'GraphQL (Apollo)',
-      'Vue.js',
-      'Express.js',
-      'Zustand',
-      'Azure',
+      'npm',
+      'Git',
+      'Bitbucket',
+      'ESLint',
+      'Prettier',
+      'Jest',
+      'Jira',
+      'Scrum',
+      'Kanban',
+      'Code review',
+      'Mentoring',
     ]
   },
 ])
@@ -110,6 +129,7 @@ export const experience = (lg) => ([
     period: EXPERIENCES[lg].FREELANCER.period,
     jobTitle: EXPERIENCES[lg].FREELANCER.jobTitle,
     responsibilities: EXPERIENCES[lg].FREELANCER.responsibilities,
+    achievements: EXPERIENCES[lg].FREELANCER.achievements,
   }
 ])
 

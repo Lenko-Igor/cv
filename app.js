@@ -24,6 +24,7 @@ const app = createApp({
         language = language === LANGUAGE.RU ? LANGUAGE.EN : LANGUAGE.RU;
 
         this.lgBtnTitle = language === LANGUAGE.EN ? 'RU' : 'EN';
+        document.documentElement.lang = language;
         this.user = commonInfo(language);
         this.titles = BLOCK_TITLES[language];
         this.techSkills = techSkills(language);
@@ -34,9 +35,9 @@ const app = createApp({
     }
   },
   mounted() {
+    document.documentElement.lang = language;
     document.getElementById("btn").addEventListener("click", this.selectLanguage)
   }
 });
 
 app.mount("#app");
-
